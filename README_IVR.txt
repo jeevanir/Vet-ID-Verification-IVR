@@ -20,6 +20,6 @@ This project is an automated Interactive Voice Response (IVR) system designed to
 * **MVP Development:** Focused on core functionality (Gather -> Validate -> Process).
 * **Error Handling:** Implemented "No Match" paths to ensure high user retention.
 * **Scalability:** The HTTP widget allows for seamless integration with live AWS Lambda or Google Cloud Function databases.
-
+Note:“This project is a 2026 modernization of an original 2007 hardware-based automation system. While the original Assembly code is lost to the 'hardware era,' the logic has been successfully migrated to a Python/Twilio cloud architecture.”
 ---
 *Created as a Case Study for Technical Agile Coordination.*
